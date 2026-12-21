@@ -346,7 +346,6 @@
             if (set.TitleCall && storyPhase >= set.StoryPhaseCondition) {
                 call.name = set.TitleCall;
             }
-            console.log(call.name);
         });
         return call;
     };
