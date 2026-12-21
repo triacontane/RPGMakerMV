@@ -6,6 +6,7 @@
 // http://opensource.org/licenses/mit-license.php
 // ----------------------------------------------------------------------------
 // Version
+// 1.2.1 2026/12/21 パラメータで指定するシーン名がScene_GameEndではなく、Scene_Endになっていた問題を修正
 // 1.2.0 2024/04/18 本プラグインの機能をシーン毎に無効にできる機能を追加
 // 1.1.1 2022/02/05 メッセージウィンドウなどに表示されるページ送り画像のアニメーションが止まってしまう問題を修正
 // 1.1.0 2021/08/08 MZ向けにリファクタリング
@@ -52,7 +53,7 @@
  * @option ロード
  * @value Scene_Load
  * @option ゲーム終了
- * @value Scene_End
+ * @value Scene_GameEnd
  * @option ショップ
  * @value Scene_Shop
  * @option 名前入力

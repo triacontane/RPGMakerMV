@@ -6,6 +6,7 @@
  http://opensource.org/licenses/mit-license.php
 ----------------------------------------------------------------------------
  Version
+ 1.0.1 2026/12/21 パラメータで指定するシーン名がScene_GameEndではなく、Scene_Endになっていた問題を修正
  1.0.0 2025/11/24 初版
 ----------------------------------------------------------------------------
  [X]      : https://x.com/triacontane/
@@ -65,7 +66,7 @@
  * @option ロード
  * @value Scene_Load
  * @option ゲーム終了
- * @value Scene_End
+ * @value Scene_GameEnd
  * @option ショップ
  * @value Scene_Shop
  * @option 名前入力

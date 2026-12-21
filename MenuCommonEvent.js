@@ -6,6 +6,7 @@
 // http://opensource.org/licenses/mit-license.php
 // ----------------------------------------------------------------------------
 // Version
+// 1.5.4 2026/12/21 パラメータで指定するシーン名がScene_GameEndではなく、Scene_Endになっていた問題を修正
 // 1.5.3 2025/01/18 最新版のSceneCustomMenu.jsと併用できるよう修正
 // 1.5.2 2024/10/20 オプション画面にコモンイベントを設定してタイトル画面から開くとエラーになる問題を修正
 // 1.5.1 2022/10/06 メニュー画面のサブコマンドプラグインとの定義順の制約アノテーションを追加
@@ -172,7 +173,7 @@
  * @option ロード
  * @value Scene_Load
  * @option ゲーム終了
- * @value Scene_End
+ * @value Scene_GameEnd
  * @option ショップ
  * @value Scene_Shop
  * @option 名前入力

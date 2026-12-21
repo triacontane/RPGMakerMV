@@ -6,6 +6,7 @@
 // http://opensource.org/licenses/mit-license.php
 // ----------------------------------------------------------------------------
 // Version
+// 3.20.1 2026/12/21 パラメータで指定するシーン名がScene_GameEndではなく、Scene_Endになっていた問題を修正
 // 3.20.0 2025/09/21 サイドビューでも戦闘アニメの表示対象を立ち絵にできるよう仕様変更
 //                   立ち絵のフェード機能を画像単位で無効にできる機能を追加
 // 3.19.0 2025/09/19 立ち絵のフェード時に表示位置をスライドさせる機能を追加
@@ -532,7 +533,7 @@
  * @option ロード
  * @value Scene_Load
  * @option ゲーム終了
- * @value Scene_End
+ * @value Scene_GameEnd
  * @option ショップ
  * @value Scene_Shop
  * @option 名前入力
@@ -644,7 +645,7 @@
  * @option ロード
  * @value Scene_Load
  * @option ゲーム終了
- * @value Scene_End
+ * @value Scene_GameEnd
  * @option ショップ
  * @value Scene_Shop
  * @option 名前入力

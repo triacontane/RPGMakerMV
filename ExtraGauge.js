@@ -6,6 +6,7 @@
  http://opensource.org/licenses/mit-license.php
 ----------------------------------------------------------------------------
  Version
+ 1.24.3 2026/12/21 パラメータで指定するシーン名がScene_GameEndではなく、Scene_Endになっていた問題を修正
  1.24.2 2026/03/19 ゲージの現在値が最大値を超えたとき、ゲージ右端の黒枠が表示されなくなる問題を修正
  1.24.1 2026/02/15 不要なログ出力が残っていたので削除
  1.24.0 2026/01/15 ゲージごとに表示優先度を設定できる機能を追加
@@ -177,7 +178,7 @@
  * @option ロード
  * @value Scene_Load
  * @option ゲーム終了
- * @value Scene_End
+ * @value Scene_GameEnd
  * @option ショップ
  * @value Scene_Shop
  * @option 名前入力

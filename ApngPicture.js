@@ -6,6 +6,7 @@
  http://opensource.org/licenses/mit-license.php
 ----------------------------------------------------------------------------
  Version
+ 2.4.4 2026/12/21 パラメータで指定するシーン名がScene_GameEndではなく、Scene_Endになっていた問題を修正
  2.4.3 2025/06/29 PluginCommonBaseが必要な旨のヘルプを追加
  2.4.2 2023/10/27 シーンのAPNGに表示スイッチを指定したとき、スイッチがOFFでも一瞬だけ表示されてしまう問題を修正
  2.4.1 2023/03/21 GIFファイルを使用する場合のヘルプ文言を分かりやすく修正
@@ -250,7 +251,7 @@
  * @option ロード
  * @value Scene_Load
  * @option ゲーム終了
- * @value Scene_End
+ * @value Scene_GameEnd
  * @option ショップ
  * @value Scene_Shop
  * @option 名前入力
@@ -481,7 +482,7 @@
  * @option Scene_Options
  * @option Scene_Save
  * @option Scene_Load
- * @option Scene_End
+ * @option Scene_GameEnd
  * @option Scene_Shop
  * @option Scene_Name
  * @option Scene_Debug
